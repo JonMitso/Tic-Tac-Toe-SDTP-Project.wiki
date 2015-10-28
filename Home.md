@@ -1,7 +1,7 @@
 Version history
 
 Iteration 1:
-- drew a UML diagram to show the relationship of different classes
+- drew a UML diagram to show the relationship of different classes: http://i.imgur.com/iSXtrzs.jpg
 - established structure of the product classes, core of the code
 - implemented encapsulation and abstraction of classes
 
