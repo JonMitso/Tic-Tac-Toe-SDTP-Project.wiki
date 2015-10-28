@@ -52,3 +52,5 @@ The game itself follows the standard gameplay of placing ships and firing on shi
 * Can draw naughts and crosses onto screen upon clicking a square
 * maintained the state of drawn objects within grid squares 
 * Comments added/and heavily documented
+
+# Meeting Minutes 
