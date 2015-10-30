@@ -14,7 +14,8 @@ The goal is to design and build a Tic-Tac-Toe game whilst using various tools an
 **Functional**
 * Shall display a ‘game over’ message once the match is complete 	
 **Functional**
-* At the end of the round, shall prompt the user to continue via pressing ‘enter’, or quit via pressing ‘esc’ or ‘q’	****Functional
+* At the end of the round, shall prompt the user to continue via pressing ‘enter’, or quit via pressing ‘esc’ or ‘q’	
+**Functional**
 * Shall have a black background with white game overlay 	
 **Non - Functional**
 * Shall flash squares of winning row 	
