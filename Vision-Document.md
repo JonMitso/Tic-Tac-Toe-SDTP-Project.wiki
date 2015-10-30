@@ -1,3 +1,10 @@
+# Distinction Task 7.1 Vision Statement and Document 
+## Jonathon Mitsopoulos - 7666705 
+## Jarrod Wade - 100375562
+## Alex Panetta - 100583190
+## Lab: EN310 3.30pm Wednesday 
+### Tutor: Edmonds Lau
+
 # Project Vision:
 ## Executive Summary
 
