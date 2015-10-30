@@ -8,39 +8,39 @@ The goal is to design and build a Tic-Tac-Toe game whilst using various tools an
 
 # Scope/initial requirements:  
 * Shall accept user input in the form of a click within a square on the 3 x 3 grid, and place an ‘X’ or ‘O’ depending on which players turn it is.	
-****Functional
-* Shall for each placement make a sound that is different for each player, such as a higher and lower tone. 	****Functional
+**Functional**
+* Shall for each placement make a sound that is different for each player, such as a higher and lower tone. 	**Functional**
 * Shall maintain individual scores for player 1, 2 and ties. 	
-****Functional
+**Functional**
 * Shall display a ‘game over’ message once the match is complete 	
-****Functional
+**Functional**
 * At the end of the round, shall prompt the user to continue via pressing ‘enter’, or quit via pressing ‘esc’ or ‘q’	****Functional
 * Shall have a black background with white game overlay 	
-****Non - Functional
+**Non - Functional**
 * Shall flash squares of winning row 	
-****Functional 
+**Functional**
 * Shall highlight particular players name when it’s their turn 	
-****Functional
+**Functional**
 * Shall accept ‘player name’ input on game start 	
-****Functional
+**Functional**
 * Shall remember players names if players chose to continue 	
-****Functional
+**Functional**
 * Each square shall be occupied by one icon	
-****Functional
+**Functional**
 * There shall be only 2 players at any given time 	
-****Functional
+**Functional**
 * Each player shall either be a nought ‘O’ or cross ‘X’ 	
-****Functional
+**Functional**
 * The board shall be divided into 3 x 3 squares 	
-****Functional
+**Functional**
 * 3 icons of the same type appearing vertically, horizontally or diagonally shall indicate a win  	
-****Functional
+**Functional**
 * If all squares on the board are filled and 3 icons of the same type don’t appear vertically, horizontally or diagonally shall indicate a tie	
-****Functional
+**Functional**
 * Shall allow the user to quit at any time via pressing ‘esc’ or ‘q’	
-****Functional
+**Functional**
 * Shall break if unknown input is made 	
-****Non - Functional
+**Non - Functional**
 
 The scope of this project is to create a variation of Tic-Tac-Toe, written in C# that meets most of the above requirements as closely as possible. It shall be supported by various documentation including write ups on the tools and practices used throughout the development process. A continuous integration report, discussing the benefits of using this practice as a critical agile process. A test driven development report highlighting evidence of testing, linking it the CI process and discussing the importance of testing on a project of any scale. A contribution and leadership report outlining each team member’s involvement in the project and any leadership roles undertaken throughout. The key stakeholder in our case is our agile coach who will be assessing the final outcome. 
 
