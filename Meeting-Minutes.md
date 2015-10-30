@@ -66,16 +66,6 @@ General Items
 * The code must be well documented and changes through iteration must be clear when committed . 
 * Identify any bugs, continue to look for them and note what they are so they can be resolved immediately. 
 
-YESTERDAY
-
-Youuploaded an item
-Fri 9:57 PM
-Text
-Meeting Agenda Template 27:10:15.txt
-No recorded activity before October 30, 2015
-Get Drive for PC
-All selections cleared
-
 Date/Location: 27-Oct-2015 at 15:30 in EN310
 Information Updates/Reminders
 =============================]
