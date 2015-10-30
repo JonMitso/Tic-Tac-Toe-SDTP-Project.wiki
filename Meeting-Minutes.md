@@ -68,7 +68,7 @@ General Items
 
 Date/Location: 27-Oct-2015 at 15:30 in EN310
 Information Updates/Reminders
-=============================]
+=============================
 * Last week we were still in our frist sprint of which has concluded as of the start of this meeting. 
 * This week is about discussing what was completed
 * Refer to the product / sprint backlog to determine what tasks are still outstanding
