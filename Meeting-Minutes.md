@@ -1,5 +1,5 @@
-# Meeting Minutes
 Date/Location: 6-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * The next four weeks are going to involve the developement of a version of Tic-Tac-Toe coded in C# to meet the distinction requirement for this unit.
@@ -24,6 +24,7 @@ General Items
 * Design a UML diagram to show links between classes.
 
 Date/Location: 13-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * Last week was about setting up the project. 
@@ -47,6 +48,7 @@ General Items
 * Identify any bugs, continue to look for them and note what they are. 
 
 Date/Location: 20-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * Last week was about preparing for and commencing the first sprint
@@ -67,6 +69,7 @@ General Items
 * Identify any bugs, continue to look for them and note what they are so they can be resolved immediately. 
 
 Date/Location: 27-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * Last week we were still in our frist sprint of which has concluded as of the start of this meeting. 
@@ -88,6 +91,7 @@ General Items
 * Identify any bugs, continue to look for them and note what they are. 
 
 Date/Location: 28-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * Last week was about preparing for and commencing the second sprint
@@ -111,17 +115,8 @@ General Items
 * The code must be well documented and changes through iteration must be clear. 
 * Identify any bugs, continue to look for them and note what they are. 
 
-YESTERDAY
-
-Youuploaded an item
-Fri 9:57 PM
-Text
-Meeting Agenda Template 29:10:15 - Met Agile Coach.txt
-No recorded activity before October 30, 2015
-Get Drive for PC
-All selections cleared
-
 Date/Location: 29-Oct-2015 at 11:00 in EN510a
+
 Information Updates/Reminders
 =============================
 * Over the past few weeks we have been working on the project and are currently in our second sprint with iteration 3 on the horizon. 
@@ -140,6 +135,7 @@ General Items
 * Identify any bugs, continue to look for them and note what they are. 
 
 Date/Location: 20-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * Last week was about discussing progress on the second sprint
@@ -160,6 +156,7 @@ General Items
 * Identify any bugs, continue to look for them and note what they are. 
 
 Date/Location: 20-Oct-2015 at 15:30 in EN310
+
 Information Updates/Reminders
 =============================
 * Last week was about discussing progress on the second sprint
