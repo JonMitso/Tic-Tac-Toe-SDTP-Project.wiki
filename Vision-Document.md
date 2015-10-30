@@ -9,7 +9,8 @@ The goal is to design and build a Tic-Tac-Toe game whilst using various tools an
 # Scope/initial requirements:  
 * Shall accept user input in the form of a click within a square on the 3 x 3 grid, and place an ‘X’ or ‘O’ depending on which players turn it is.	
 **Functional**
-* Shall for each placement make a sound that is different for each player, such as a higher and lower tone. 	**Functional**
+* Shall for each placement make a sound that is different for each player, such as a higher and lower tone. 
+**Functional**
 * Shall maintain individual scores for player 1, 2 and ties. 	
 **Functional**
 * Shall display a ‘game over’ message once the match is complete 	
